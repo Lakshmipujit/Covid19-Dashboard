@@ -1,0 +1,100 @@
+.counter {
+  background-color: hsl(var(--card));
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  border: 2px solid transparent;
+  transition: all 0.2s;
+}
+
+.counter-clickable {
+  cursor: pointer;
+}
+
+.counter-clickable:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.counter-confirmed {
+  border-color: hsl(var(--confirmed));
+}
+
+.counter-active {
+  border-color: hsl(var(--active));
+}
+
+.counter-recovered {
+  border-color: hsl(var(--recovered));
+}
+
+.counter-deceased {
+  border-color: hsl(var(--deceased));
+}
+
+.counter.counter-active {
+  background-color: hsl(var(--card) / 0.8);
+  box-shadow: 0 0 0 2px hsl(var(--primary));
+}
+
+.counter-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.counter-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.counter-icon {
+  font-size: 1.5rem;
+}
+
+.counter-confirmed .counter-icon {
+  color: hsl(var(--confirmed));
+}
+
+.counter-active .counter-icon {
+  color: hsl(var(--active));
+}
+
+.counter-recovered .counter-icon {
+  color: hsl(var(--recovered));
+}
+
+.counter-deceased .counter-icon {
+  color: hsl(var(--deceased));
+}
+
+.counter-label {
+  color: hsl(var(--muted-foreground));
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.counter-count {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.counter-confirmed .counter-count {
+  color: hsl(var(--confirmed));
+}
+
+.counter-active .counter-count {
+  color: hsl(var(--active));
+}
+
+.counter-recovered .counter-count {
+  color: hsl(var(--recovered));
+}
+
+.counter-deceased .counter-count {
+  color: hsl(var(--deceased));
+}
+
+.counter-image {
+  display: none;
+}
